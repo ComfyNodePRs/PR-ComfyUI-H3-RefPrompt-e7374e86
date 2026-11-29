@@ -1,6 +1,6 @@
 # ComfyUI-H3-RefPrompt
 
-[![MiniMax H3 nodes walkthrough](https://img.youtube.com/vi/Oms37D_pug0/maxresdefault.jpg)]([https://www.youtube.com/watch?v=AbC123xYz](https://youtu.be/Oms37D_pug0))
+[![MiniMax H3 nodes walkthrough](https://img.youtube.com/vi/Oms37D_pug0/maxresdefault.jpg)](https://youtu.be/Oms37D_pug0)
 
 Writes MiniMax H3 **Ref2VA** (reference to video + audio) prompts for you.
 
