@@ -1,0 +1,14 @@
+[project]
+name = "h3-refprompt"
+description = "Writes MiniMax H3 Ref2VA (reference to video + audio) prompts from named, role-tagged image, video and audio references."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Generation3dX/ComfyUI-H3-RefPrompt"
+
+[tool.comfy]
+PublisherId = "generation3dx"
+DisplayName = "H3 RefPrompt"
